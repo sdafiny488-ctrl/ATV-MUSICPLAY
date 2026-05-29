@@ -1,0 +1,95 @@
+:root{
+  --roxo: #611515;
+  --preto: #232121;
+  --branco: white;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-image: url(download\ \(1\).jpg);
+  background-size: cover;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+}
+
+.container{
+  background-color: #242424;
+
+  width: 700px;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.conteudo{
+  width: 50%;
+}
+
+.titulo{
+  color: var(--roxo);
+  font-size: 35px;
+
+  margin-bottom: 15px;
+}
+
+.descricao{
+  color: var(--branco);
+
+  margin-bottom: 20px;
+
+  font-size: 16px;
+}
+
+.botoes{
+  display: flex;
+  gap: 10px;
+}
+
+.btn{
+  padding: 10px 20px;
+
+  border: none;
+
+  cursor: pointer;
+
+  border-radius: 5px;
+}
+
+.btn-primary{
+  background-color: var(--roxo);
+  color: white;
+}
+
+.btn-secondary{
+  background-color: transparent;
+  border: 2px solid var(--roxo);
+  color: white;
+}
+
+.btn:hover{
+  opacity: 0.8;
+}
+
+.imagem{
+  width: 50%;
+}
+
+.imagem img{
+  width: 100%;
+  border-radius: 10px;
+}
